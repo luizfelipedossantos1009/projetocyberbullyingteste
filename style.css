@@ -1,0 +1,269 @@
+/* RESET E VARIÁVEIS DE ACESSIBILIDADE */
+:root {
+  --primary-color: #0d47a1; /* Azul escuro com bom contraste (WCAG AAA) */
+    --secondary-color: #d32f2f; /* Vermelho para destaque/ajuda */
+      --bg-color: #ffffff;
+        --bg-alt-color: #f4f6f8;
+          --text-color: #212121; /* Texto escuro para alta legibilidade */
+            --focus-ring: #ffb300; /* Indicador visível de foco */
+              --font-family: Arial, Helvetica, sans-serif;
+              }
+
+              * {
+                box-sizing: border-box;
+                  margin: 0;
+                    padding: 0;
+                    }
+
+                    body {
+                      font-family: var(--font-family);
+                        font-size: 1.125rem; /* 18px para leitura confortável */
+                          line-height: 1.6;
+                            color: var(--text-color);
+                              background-color: var(--bg-color);
+                              }
+
+                              .container {
+                                width: 90%;
+                                  max-width: 1100px;
+                                    margin: 0 auto;
+                                      padding: 0 15px;
+                                      }
+
+                                      /* LINK PARA NAVEGAÇÃO VIA TECLADO */
+                                      .skip-link {
+                                        position: absolute;
+                                          top: -40px;
+                                            left: 0;
+                                              background: var(--primary-color);
+                                                color: #ffffff;
+                                                  padding: 8px 16px;
+                                                    z-index: 100;
+                                                      text-decoration: none;
+                                                        font-weight: bold;
+                                                        }
+
+                                                        .skip-link:focus {
+                                                          top: 0;
+                                                          }
+
+                                                          /* INDICAÇÃO DE FOCO ACESSÍVEL PARA TECLADO */
+                                                          a:focus, button:focus {
+                                                            outline: 3px solid var(--focus-ring);
+                                                              outline-offset: 3px;
+                                                              }
+
+                                                              /* HEADER E NAV */
+                                                              .header {
+                                                                background-color: var(--primary-color);
+                                                                  color: #ffffff;
+                                                                    padding: 1rem 0;
+                                                                    }
+
+                                                                    .header .container {
+                                                                      display: flex;
+                                                                        justify-content: space-between;
+                                                                          align-items: center;
+                                                                            flex-wrap: wrap;
+                                                                              gap: 15px;
+                                                                              }
+
+                                                                              .header a {
+                                                                                color: #ffffff;
+                                                                                  text-decoration: none;
+                                                                                  }
+
+                                                                                  .header nav ul {
+                                                                                    display: flex;
+                                                                                      list-style: none;
+                                                                                        gap: 20px;
+                                                                                        }
+
+                                                                                        .header nav a:hover, .header nav a:focus {
+                                                                                          text-decoration: underline;
+                                                                                          }
+
+                                                                                          /* BOTÃO DE AJUDA */
+                                                                                          .btn-ajuda {
+                                                                                            background-color: var(--secondary-color);
+                                                                                              color: #ffffff !important;
+                                                                                                padding: 10px 20px;
+                                                                                                  border-radius: 4px;
+                                                                                                    font-weight: bold;
+                                                                                                      text-transform: uppercase;
+                                                                                                      }
+
+                                                                                                      .btn-ajuda:hover {
+                                                                                                        background-color: #b71c1c;
+                                                                                                        }
+
+                                                                                                        /* HERO SECTION */
+                                                                                                        .hero {
+                                                                                                          background-color: var(--bg-alt-color);
+                                                                                                            padding: 3rem 0;
+                                                                                                              text-align: center;
+                                                                                                                border-bottom: 2px solid #e0e0e0;
+                                                                                                                }
+
+                                                                                                                .hero h2 {
+                                                                                                                  font-size: 2.2rem;
+                                                                                                                    margin-bottom: 1rem;
+                                                                                                                      color: var(--primary-color);
+                                                                                                                      }
+
+                                                                                                                      /* SEÇÕES GERAIS */
+                                                                                                                      .secao {
+                                                                                                                        padding: 3rem 0;
+                                                                                                                        }
+
+                                                                                                                        .bg-alt {
+                                                                                                                          background-color: var(--bg-alt-color);
+                                                                                                                          }
+
+                                                                                                                          h2 {
+                                                                                                                            font-size: 1.8rem;
+                                                                                                                              margin-bottom: 1.2rem;
+                                                                                                                                color: var(--primary-color);
+                                                                                                                                }
+
+                                                                                                                                h3 {
+                                                                                                                                  font-size: 1.3rem;
+                                                                                                                                    margin-bottom: 0.5rem;
+                                                                                                                                    }
+
+                                                                                                                                    ul {
+                                                                                                                                      margin-left: 20px;
+                                                                                                                                      }
+
+                                                                                                                                      li {
+                                                                                                                                        margin-bottom: 10px;
+                                                                                                                                        }
+
+                                                                                                                                        /* CARDS */
+                                                                                                                                        .card {
+                                                                                                                                          background: #ffffff;
+                                                                                                                                            border: 1px solid #ccc;
+                                                                                                                                              border-left: 5px solid var(--primary-color);
+                                                                                                                                                padding: 15px;
+                                                                                                                                                  margin-top: 15px;
+                                                                                                                                                    border-radius: 4px;
+                                                                                                                                                    }
+
+                                                                                                                                                    /* GRID SOLUÇÕES */
+                                                                                                                                                    .grid-solucoes {
+                                                                                                                                                      display: grid;
+                                                                                                                                                        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                                                                                                                                                          gap: 20px;
+                                                                                                                                                          }
+
+                                                                                                                                                          /* CANAL DE AJUDA */
+                                                                                                                                                          .ajuda-section {
+                                                                                                                                                            background-color: #e3f2fd;
+                                                                                                                                                              text-align: center;
+                                                                                                                                                                border-radius: 8px;
+                                                                                                                                                                }
+
+                                                                                                                                                                .botoes-canal {
+                                                                                                                                                                  display: flex;
+                                                                                                                                                                    justify-content: center;
+                                                                                                                                                                      gap: 15px;
+                                                                                                                                                                        margin-top: 20px;
+                                                                                                                                                                          flex-wrap: wrap;
+                                                                                                                                                                          }
+
+                                                                                                                                                                          .btn-canal {
+                                                                                                                                                                            background-color: var(--primary-color);
+                                                                                                                                                                              color: #ffffff;
+                                                                                                                                                                                padding: 12px 24px;
+                                                                                                                                                                                  text-decoration: none;
+                                                                                                                                                                                    font-weight: bold;
+                                                                                                                                                                                      border-radius: 4px;
+                                                                                                                                                                                      }
+
+                                                                                                                                                                                      /* FOOTER */
+                                                                                                                                                                                      .footer {
+                                                                                                                                                                                        background-color: var(--text-color);
+                                                                                                                                                                                          color: #ffffff;
+                                                                                                                                                                                            text-align: center;
+                                                                                                                                                                                              padding: 1.5rem 0;
+                                                                                                                                                                                                font-size: 0.95rem;
+                                                                                                                                                                                                }
+                                                                                                                                                                                                /* BARRA DE ACESSIBILIDADE */
+                                                                                                                                                                                                .barra-acessibilidade {
+                                                                                                                                                                                                  background-color: #e0e0e0;
+                                                                                                                                                                                                    padding: 8px 0;
+                                                                                                                                                                                                      font-size: 0.95rem;
+                                                                                                                                                                                                        border-bottom: 1px solid #ccc;
+                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                        .barra-acessibilidade .container {
+                                                                                                                                                                                                          display: flex;
+                                                                                                                                                                                                            justify-content: space-between;
+                                                                                                                                                                                                              align-items: center;
+                                                                                                                                                                                                                flex-wrap: wrap;
+                                                                                                                                                                                                                  gap: 10px;
+                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                  .controles-fonte, .controles-contraste {
+                                                                                                                                                                                                                    display: flex;
+                                                                                                                                                                                                                      align-items: center;
+                                                                                                                                                                                                                        gap: 8px;
+                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                        .barra-acessibilidade button {
+                                                                                                                                                                                                                          background-color: #ffffff;
+                                                                                                                                                                                                                            color: #212121;
+                                                                                                                                                                                                                              border: 1px solid #767676;
+                                                                                                                                                                                                                                padding: 4px 10px;
+                                                                                                                                                                                                                                  font-weight: bold;
+                                                                                                                                                                                                                                    border-radius: 4px;
+                                                                                                                                                                                                                                      cursor: pointer;
+                                                                                                                                                                                                                                        font-size: 0.9rem;
+                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                        .barra-acessibilidade button:hover {
+                                                                                                                                                                                                                                          background-color: #f0f0f0;
+                                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                                          /* TEMA DE ALTO CONTRASTE (WCAG AAA) */
+                                                                                                                                                                                                                                          body.alto-contraste {
+                                                                                                                                                                                                                                            background-color: #000000 !important;
+                                                                                                                                                                                                                                              color: #ffff00 !important; /* Texto amarelo em fundo preto garante altíssimo contraste */
+                                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                                              body.alto-contraste header,
+                                                                                                                                                                                                                                              body.alto-contraste footer,
+                                                                                                                                                                                                                                              body.alto-contraste .barra-acessibilidade,
+                                                                                                                                                                                                                                              body.alto-contraste .secao,
+                                                                                                                                                                                                                                              body.alto-contraste .hero,
+                                                                                                                                                                                                                                              body.alto-contraste .card,
+                                                                                                                                                                                                                                              body.alto-contraste .ajuda-section {
+                                                                                                                                                                                                                                                background-color: #000000 !important;
+                                                                                                                                                                                                                                                  color: #ffffff !important;
+                                                                                                                                                                                                                                                    border-color: #ffffff !important;
+                                                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                                                    body.alto-contraste h1,
+                                                                                                                                                                                                                                                    body.alto-contraste h2,
+                                                                                                                                                                                                                                                    body.alto-contraste h3,
+                                                                                                                                                                                                                                                    body.alto-contraste strong {
+                                                                                                                                                                                                                                                      color: #ffff00 !important;
+                                                                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                                                                      body.alto-contraste a {
+                                                                                                                                                                                                                                                        color: #00ffff !important; /* Links em ciano brilhante */
+                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                        body.alto-contraste button,
+                                                                                                                                                                                                                                                        body.alto-contraste .btn-ajuda,
+                                                                                                                                                                                                                                                        body.alto-contraste .btn-canal {
+                                                                                                                                                                                                                                                          background-color: #000000 !important;
+                                                                                                                                                                                                                                                            color: #ffff00 !important;
+                                                                                                                                                                                                                                                              border: 2px solid #ffff00 !important;
+                                                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                                                              body.alto-contraste button:focus,
+                                                                                                                                                                                                                                                              body.alto-contraste a:focus {
+                                                                                                                                                                                                                                                                outline: 3px solid #ffffff !important;
+                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                
